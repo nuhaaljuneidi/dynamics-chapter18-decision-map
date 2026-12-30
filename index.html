@@ -162,6 +162,13 @@
   @media (max-width:760px){
     .level[data-depth="3"]{margin-left:48px;padding-left:14px;border-left:3px solid var(--line)}
   }
+  .disk-check{max-width:980px;margin:18px auto;padding:16px;background:white;border-left:4px solid var(--gold);line-height:1.55;font-size:15px}
+  .disk-check h2{font-size:18px;color:var(--navy);margin:0}
+  .disk-check p{margin:8px 0}
+  .disk-check summary{cursor:pointer;color:var(--blue);font-weight:bold;padding:10px 0}
+  .disk-check summary:focus-visible{outline:2px solid var(--blue)}
+  .disk-check details{border-top:1px solid #c8d0da}
+  body.exporting .disk-check{display:none}
 </style>
 </head>
 <body>
@@ -299,6 +306,26 @@
 
 </div>
 
+<section class="disk-check" aria-labelledby="disk-title">
+  <h2 id="disk-title">Quick check · Will the disk roll or slip?</h2>
+  <p>A uniform solid disk starts from rest on a level floor. Its mass is 3.0 kg and its radius is 0.20 m. A horizontal force of 12 N pulls the center G to the right. The coefficient of static friction is 0.20. Use g = 9.81 m/s².</p>
+  <p>Sketch the free-body diagram. Which way does friction act? Predict whether the disk can roll without slipping, then check each step.</p>
+  <details>
+    <summary>1. Which force makes the disk spin?</summary>
+    <p>The pull, weight and normal force all have lines of action through G. Without friction, the disk would slide right without spinning. Friction acts <strong>to the left</strong> at the bottom of the disk, producing a clockwise moment about G.</p>
+  </details>
+  <details>
+    <summary>2. What acceleration would rolling require?</summary>
+    <p>Choose general plane motion. Take rightward and clockwise as positive. Let f be the magnitude of friction. The disk has I<sub>G</sub> = mR²/2 = 0.060 kg·m².</p>
+    <p>Translation gives 12 − f = ma. Rotation about G gives fR = I<sub>G</sub>α. Assume rolling without slipping for now, so a = αR.</p>
+    <p>Substitution gives f = ma/2 and 12 = 3ma/2. Thus <strong>a = 2.67 m/s² rightward</strong>, α = 13.3 rad/s² clockwise and f = 4.00 N.</p>
+  </details>
+  <details>
+    <summary>3. Does the floor provide enough friction?</summary>
+    <p>The normal force is mg = 29.43 N. The maximum static friction is 0.20 × 29.43 = 5.89 N. Only 4.00 N is needed, so <strong>the disk rolls without slipping</strong>.</p>
+    <p>What if the coefficient drops to 0.10? The limit falls to 2.94 N. The disk slips, so drop the constraint a = αR and use kinetic friction to find the new acceleration.</p>
+  </details>
+</section>
 <footer class="guidance">
   <div class="t">Draw the free-body diagram and the kinetic diagram side by side — then choose the moment point.</div>
   <div>• Moments about G: ΣM<sub>G</sub> = I<sub>G</sub>α always works.</div>
